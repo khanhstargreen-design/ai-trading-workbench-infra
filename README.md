@@ -1,9 +1,9 @@
 # Institutional AI Trading Workbench — Open-Source Infrastructure Core
 
+[![CI](https://github.com/khanhstargreen-design/ai-trading-workbench-infra/actions/workflows/ci.yml/badge.svg)](https://github.com/khanhstargreen-design/ai-trading-workbench-infra/actions/workflows/ci.yml)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Safety: Fail-Closed](https://img.shields.io/badge/Execution-Fail--Closed%20%7C%20Paper--Shadow-red.svg)](SECURITY.md)
-[![Tests: Pytest](https://img.shields.io/badge/Tests-Pytest%20Verified-brightgreen.svg)](tests/test_quant_infra.py)
 
 An **offline-first, fail-closed quantitative trading infrastructure & portfolio risk control plane** built with institutional engineering discipline: cryptographic order authorization, capped Equal Risk Contribution (ERC) allocation, statistical forward-validation gates, and zero-token operational monitoring.
 
@@ -75,6 +75,7 @@ python -m venv .venv
 # Windows: .venv\Scripts\activate  |  Linux/macOS: source .venv/bin/activate
 pip install -r requirements.txt
 PYTHONPATH=src pytest -v
+PYTHONPATH=src python examples/demo_quickstart.py
 ```
 
 ### Example: Capped ERC + Fail-Closed Containment
